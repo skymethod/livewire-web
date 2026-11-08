@@ -1,12 +1,14 @@
 ---
 title: "livewire.io: Podcasting ▷ Forward"
 date: 2025-04-10T17:58:00-04:00
-lastmod: 2026-11-01T17:22:00-05:00
+lastmod: 2026-11-08T12:05:00-05:00
 ---
 
 {{< p index-subhead "Podcasting ▷ Forward" >}}
 
 ---
+
+New graphs: [Buzzsprout Statistics, visualized](/buzzsprout-stats-visualized)
 
 New data: [Top Podcast CDNs by Episode Share (Oct 2026)](/podcast-cdns-by-episode-share)
 
@@ -15,8 +17,6 @@ New data: [Top Podcast Tracking Services by Episode Share (Oct 2026)](/podcast-t
 New data: [Top Podcast Hosting Companies by Episode Share (Oct 2026)](/podcast-hosts-by-episode-share)
 
 New graphs: [Transistor Statistics, visualized](/transistor-stats-visualized)
-
-New graphs: [Buzzsprout Statistics, visualized](/buzzsprout-stats-visualized)
 
 Deep dive: [HLS video in podcasts, who's doing what?](/hls-video-in-podcasts)
 
